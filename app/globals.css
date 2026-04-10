@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  /* Art Nouveau Color Palette */
+  --color-secondary-fixed: #eee2c1;
+  --color-primary-fixed-dim: #ecc165;
+  --color-primary-fixed: #ffdfa0;
+  --color-primary: #6f5100;
+  --color-surface-tint: #795900;
+  --color-primary-container: #8b6914;
+  --color-outline: #807665;
+  --color-on-surface-variant: #4e4637;
+  --color-surface: #fcf9f4;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline-variant: #d1c5b2;
+  --color-secondary-container: #eee2c1;
+  --color-surface-container-highest: #e5e2dd;
+  --color-surface-container-low: #f6f3ee;
+  --color-surface-container: #f0ede9;
+  --color-surface-container-high: #ebe8e3;
+  --color-on-surface: #1c1c19;
+  --color-on-background: #1c1c19;
+  --color-background: #fcf9f4;
+  --color-on-secondary-container: #6c644a;
+  --color-dark-bg: #1A0F08;
+  --color-secondary: #665e44;
+  --color-tertiary: #695142;
+  --color-error: #ba1a1a;
+
+  /* Typography — using next/font CSS variables injected at runtime */
+  --font-headline: var(--font-noto-serif), serif;
+  --font-body: var(--font-inter), sans-serif;
+  --font-label: var(--font-inter), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-serif: var(--font-noto-serif), serif;
+
+  /* Border Radius */
+  --radius: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: var(--font-body);
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
